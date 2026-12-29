@@ -1,0 +1,126 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Radouane Bouradouan - Cybersecurity Engineering Student">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C18"/>
+      <stop offset="55%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#081C2E"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#22D3EE"/>
+      <stop offset="65%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="160" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="shieldStroke" x1="0" y1="0" x2="160" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 150) rotate(90) scale(190 260)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B1324" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.65"/>
+    </pattern>
+    <clipPath id="roundedClip">
+      <rect width="1200" height="300" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedClip)">
+    <!-- Background -->
+    <rect width="1200" height="300" fill="url(#bgGrad)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#glowCyan)"/>
+
+    <!-- Top and bottom accent hairlines -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)"/>
+    <rect x="0" y="297" width="1200" height="3" fill="url(#accentLine)"/>
+
+    <!-- Subtle circuit lines on left -->
+    <g stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+      <path d="M 0 248 H 32 L 50 266 H 190"/>
+      <circle cx="194" cy="266" r="2.5" fill="#22D3EE" fill-opacity="0.45"/>
+      <path d="M 0 42 H 26 L 40 28 H 120"/>
+      <circle cx="124" cy="28" r="2.2" fill="#10B981" fill-opacity="0.45"/>
+    </g>
+
+    <!-- Corner brackets -->
+    <g stroke="#22D3EE" stroke-opacity="0.45" stroke-width="2" fill="none">
+      <path d="M 24 44 V 24 H 44"/>
+      <path d="M 1176 44 V 24 H 1156"/>
+      <path d="M 24 256 V 276 H 44"/>
+      <path d="M 1176 256 V 276 H 1156"/>
+    </g>
+
+    <!-- Right-side minimalist cyber shield & radar motif -->
+    <g transform="translate(888, 56)">
+      <!-- Radar rings -->
+      <circle cx="96" cy="96" r="108" stroke="#22D3EE" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="96" cy="96" r="82" stroke="#10B981" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="96" cy="96" r="56" stroke="#22D3EE" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="2 4"/>
+
+      <!-- Orbit nodes -->
+      <circle cx="96" cy="-12" r="3" fill="#22D3EE" fill-opacity="0.8"/>
+      <circle cx="178" cy="96" r="3" fill="#10B981" fill-opacity="0.8"/>
+      <circle cx="24" cy="134" r="2.5" fill="#22D3EE" fill-opacity="0.7"/>
+
+      <!-- Shield -->
+      <path d="M96 14 L156 38 V92 C156 134 128 164 96 178 C64 164 36 134 36 92 V38 L96 14 Z"
+            fill="url(#shieldGrad)" stroke="url(#shieldStroke)" stroke-width="2"/>
+      <!-- Inner shield frame -->
+      <path d="M96 29 L142 47 V91 C142 124 120 148 96 160 C72 148 50 124 50 91 V47 L96 29 Z"
+            fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.2"/>
+
+      <!-- Terminal >_ emblem inside shield -->
+      <path d="M76 80 L92 94 L76 108" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <line x1="99" y1="108" x2="117" y2="108" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Small badge label -->
+      <text x="96" y="138" text-anchor="middle" fill="#67E8F9" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2">0xSEC</text>
+    </g>
+
+    <!-- Terminal prompt pill -->
+    <g transform="translate(72, 54)">
+      <rect width="268" height="30" rx="15" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="16" cy="15" r="4" fill="#10B981"/>
+      <text x="30" y="19.5" fill="#94A3B8" font-family="Consolas, 'Liberation Mono', monospace" font-size="13">
+        <tspan fill="#22D3EE">radouane@0xsec</tspan>:<tspan fill="#64748B">~$</tspan> <tspan fill="#E2E8F0">whoami</tspan>
+      </text>
+    </g>
+
+    <!-- Main heading -->
+    <text x="72" y="142" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.5">
+      Radouane Bouradouan
+    </text>
+
+    <!-- Subtitle -->
+    <text x="72" y="182" fill="#22D3EE" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
+      Cybersecurity Engineering Student
+      <tspan fill="#475569">  |  </tspan>
+      <tspan fill="#CBD5E1">Blue Team · DFIR · Web Security</tspan>
+    </text>
+
+    <!-- Bottom info chips -->
+    <g transform="translate(72, 214)" font-family="Consolas, 'Liberation Mono', monospace" font-size="12.5">
+      <rect x="0" y="0" width="176" height="30" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <text x="88" y="19.5" text-anchor="middle" fill="#CBD5E1">Marrakech, Morocco</text>
+
+      <rect x="188" y="0" width="166" height="30" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <text x="271" y="19.5" text-anchor="middle" fill="#CBD5E1">UPM · 2024 – 2027</text>
+
+      <rect x="366" y="0" width="184" height="30" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="458" y="19.5" text-anchor="middle" fill="#67E8F9">Co-founder @ 0xSEC</text>
+
+      <rect x="562" y="0" width="128" height="30" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="626" y="19.5" text-anchor="middle" fill="#6EE7B7">CTF Player</text>
+    </g>
+  </g>
+
+  <!-- Subtle outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
